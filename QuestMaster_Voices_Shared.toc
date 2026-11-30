@@ -1,0 +1,12 @@
+## Interface: 11508, 11509, 16000, 16001, 20505, 20506, 30405, 38000, 38001, 38002, 50503, 50504
+## Title: |cFFFFD700QuestMaster|r Voices: Shared
+## Notes: Spoken quest texts for QuestMaster: quests of both factions. QuestMaster loads it when Read quests aloud is on (Settings > General > Voice).
+## Notes-deDE: Gesprochene Questtexte für QuestMaster: Quests beider Fraktionen. QuestMaster lädt es, wenn Quests vorlesen an ist (Einstellungen > Allgemein > Stimmen).
+## Version: 1.0.0
+## Author: NEXUS.GG
+## LoadOnDemand: 1
+## Dependencies: QuestMaster
+## X-License: MIT. Voices from Spoken Audio: Quests, Copyright (c) 2026 Rusty Key (see LICENSE).
+## X-Source: SpokenQuestsAudioShared 2.5.0
+
+Voices.lua
